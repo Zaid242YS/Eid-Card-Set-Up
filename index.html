@@ -1,0 +1,468 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Eid Mubarak Card Collections — Professor Zaid Ansari</title>
+<meta name="description" content="Premium Eid Mubarak greeting card collections rooted in the Sunnah. Create personalized cards with authentic Islamic greetings.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Noto+Naskh+Arabic:wght@400;600;700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root {
+  --gold: #C9A96E;
+  --gold-light: #E8D5A8;
+  --gold-dark: #8B6914;
+  --cream: #FAF7F2;
+  --deep-green: #1A3D2E;
+  --soft-green: #2D5A47;
+  --charcoal: #1C1C1E;
+  --warm-white: #FEFDFB;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  background: linear-gradient(180deg, var(--charcoal) 0%, #0D1F18 50%, var(--charcoal) 100%);
+  min-height: 100vh;
+  color: var(--cream);
+  overflow-x: hidden;
+}
+
+/* Decorative background pattern */
+body::before {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: 
+    radial-gradient(ellipse at 20% 30%, rgba(201, 169, 110, 0.04) 0%, transparent 50%),
+    radial-gradient(ellipse at 80% 70%, rgba(45, 90, 71, 0.06) 0%, transparent 50%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 60px 24px;
+  position: relative;
+  z-index: 1;
+}
+
+/* Header Section */
+.header {
+  text-align: center;
+  margin-bottom: 60px;
+  animation: fadeInDown 1s ease-out;
+}
+
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.bismillah {
+  font-family: 'Noto Naskh Arabic', serif;
+  font-size: clamp(1.4rem, 4vw, 2rem);
+  color: var(--gold);
+  direction: rtl;
+  margin-bottom: 20px;
+  opacity: 0.9;
+  letter-spacing: 0.02em;
+}
+
+.header h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2rem, 6vw, 3.2rem);
+  font-weight: 400;
+  color: var(--gold-light);
+  letter-spacing: 0.06em;
+  margin-bottom: 8px;
+}
+
+.header .arabic-title {
+  font-family: 'Noto Naskh Arabic', serif;
+  font-size: clamp(1.6rem, 4vw, 2.4rem);
+  color: var(--gold);
+  direction: rtl;
+  margin-bottom: 16px;
+}
+
+.header .subtitle {
+  font-size: 1.1rem;
+  font-weight: 300;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: rgba(250, 247, 242, 0.6);
+  margin-bottom: 24px;
+}
+
+.decorative-line {
+  width: 120px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--gold), var(--gold-light), var(--gold), transparent);
+  margin: 0 auto 24px;
+}
+
+.intro-text {
+  font-size: 1.15rem;
+  line-height: 1.8;
+  color: rgba(250, 247, 242, 0.85);
+  max-width: 640px;
+  margin: 0 auto;
+  font-style: italic;
+  font-weight: 300;
+}
+
+/* Card Collection Grid */
+.collections {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 32px;
+  margin-bottom: 60px;
+}
+
+@media (min-width: 700px) {
+  .collections {
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+  }
+}
+
+.collection-card {
+  background: linear-gradient(145deg, rgba(26, 61, 46, 0.4), rgba(28, 28, 30, 0.6));
+  border: 1px solid rgba(201, 169, 110, 0.2);
+  border-radius: 16px;
+  padding: 36px 28px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  animation: fadeInUp 0.8s ease-out both;
+}
+
+.collection-card:nth-child(1) {
+  animation-delay: 0.2s;
+}
+
+.collection-card:nth-child(2) {
+  animation-delay: 0.4s;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.collection-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--gold-dark), var(--gold), var(--gold-light), var(--gold), var(--gold-dark));
+}
+
+.collection-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(201, 169, 110, 0.4);
+  box-shadow: 
+    0 20px 60px rgba(0, 0, 0, 0.4),
+    0 0 40px rgba(201, 169, 110, 0.1);
+}
+
+.collection-badge {
+  display: inline-block;
+  padding: 6px 16px;
+  background: rgba(201, 169, 110, 0.15);
+  border: 1px solid rgba(201, 169, 110, 0.3);
+  border-radius: 20px;
+  font-size: 0.75rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 20px;
+}
+
+.collection-card h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.5rem;
+  font-weight: 400;
+  color: var(--cream);
+  margin-bottom: 12px;
+  letter-spacing: 0.04em;
+}
+
+.collection-card .card-description {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: rgba(250, 247, 242, 0.7);
+  margin-bottom: 24px;
+  font-weight: 300;
+}
+
+.collection-card .features {
+  text-align: left;
+  margin-bottom: 28px;
+  padding: 0 12px;
+}
+
+.collection-card .features li {
+  list-style: none;
+  font-size: 0.95rem;
+  color: rgba(250, 247, 242, 0.8);
+  margin-bottom: 10px;
+  padding-left: 24px;
+  position: relative;
+  font-weight: 300;
+}
+
+.collection-card .features li::before {
+  content: '✦';
+  position: absolute;
+  left: 0;
+  color: var(--gold);
+  font-size: 0.7rem;
+}
+
+.cta-button {
+  display: inline-block;
+  padding: 14px 36px;
+  background: linear-gradient(135deg, var(--gold-dark), var(--gold));
+  color: var(--charcoal);
+  text-decoration: none;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.05rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 20px rgba(201, 169, 110, 0.3);
+}
+
+.cta-button:hover {
+  background: linear-gradient(135deg, var(--gold), var(--gold-light));
+  transform: scale(1.03);
+  box-shadow: 0 6px 30px rgba(201, 169, 110, 0.4);
+}
+
+/* Sunnah Note Section */
+.sunnah-section {
+  background: rgba(45, 90, 71, 0.2);
+  border: 1px solid rgba(201, 169, 110, 0.15);
+  border-radius: 12px;
+  padding: 32px;
+  margin-bottom: 50px;
+  text-align: center;
+  animation: fadeInUp 0.8s ease-out 0.6s both;
+}
+
+.sunnah-section h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.3rem;
+  color: var(--gold-light);
+  margin-bottom: 16px;
+  font-weight: 400;
+}
+
+.sunnah-section .hadith {
+  font-style: italic;
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: rgba(250, 247, 242, 0.85);
+  margin-bottom: 12px;
+  font-weight: 300;
+}
+
+.sunnah-section .hadith-source {
+  font-size: 0.9rem;
+  color: var(--gold);
+  font-weight: 400;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding-top: 40px;
+  border-top: 1px solid rgba(201, 169, 110, 0.15);
+  animation: fadeInUp 0.8s ease-out 0.8s both;
+}
+
+.footer .branding {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.1rem;
+  color: var(--gold);
+  margin-bottom: 8px;
+  letter-spacing: 0.05em;
+}
+
+.footer .academy-name {
+  font-size: 0.9rem;
+  color: rgba(250, 247, 242, 0.5);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+
+.footer .copyright {
+  font-size: 0.8rem;
+  color: rgba(250, 247, 242, 0.4);
+}
+
+.footer-links {
+  margin-top: 20px;
+}
+
+.footer-links a {
+  color: var(--gold);
+  text-decoration: none;
+  font-size: 0.9rem;
+  margin: 0 12px;
+  transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: var(--gold-light);
+}
+
+/* Decorative Elements */
+.star-decoration {
+  color: var(--gold);
+  font-size: 0.6rem;
+  letter-spacing: 0.5em;
+  margin: 24px 0;
+  opacity: 0.6;
+}
+
+/* Mobile Optimizations */
+@media (max-width: 480px) {
+  .container {
+    padding: 40px 16px;
+  }
+  
+  .collection-card {
+    padding: 28px 20px;
+  }
+  
+  .cta-button {
+    padding: 12px 28px;
+    font-size: 0.95rem;
+  }
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+  
+  <!-- Header -->
+  <header class="header">
+    <p class="bismillah">بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْم</p>
+    <h1>Eid Mubarak</h1>
+    <p class="arabic-title">عيد مبارك</p>
+    <p class="subtitle">Premium Card Collections</p>
+    <div class="decorative-line"></div>
+    <p class="intro-text">
+      Send heartfelt Eid greetings rooted in the Sunnah. Each collection features authentic Islamic 
+      du'ās, elegant designs, and personalization tools to create meaningful cards for family, 
+      friends, and colleagues.
+    </p>
+  </header>
+
+  <!-- Collection Cards -->
+  <section class="collections">
+    
+    <!-- Collection 1: Signature Greetings -->
+    <article class="collection-card">
+      <span class="collection-badge">Collection I</span>
+      <h2>Signature Greetings</h2>
+      <p class="card-description">
+        Personalized Eid cards with your custom signature, name, and heartfelt message built into each design.
+      </p>
+      <ul class="features">
+        <li>Add your personal signature</li>
+        <li>Customize sender & recipient names</li>
+        <li>10 elegant card designs</li>
+        <li>Authentic Sunnah-based greetings</li>
+        <li>Download as high-quality images</li>
+      </ul>
+      <a href="https://ansari-eid-cards-with-signature-gre.vercel.app/" class="cta-button" target="_blank" rel="noopener">
+        Open Collection →
+      </a>
+    </article>
+
+    <!-- Collection 2: Premium Cards -->
+    <article class="collection-card">
+      <span class="collection-badge">Collection II</span>
+      <h2>Premium Collection</h2>
+      <p class="card-description">
+        Luxurious designs featuring Arabic calligraphy, gold accents, and timeless elegance for distinguished greetings.
+      </p>
+      <ul class="features">
+        <li>10 premium luxury designs</li>
+        <li>Authentic Arabic du'ās</li>
+        <li>Gold & jewel-tone palettes</li>
+        <li>Professional-grade exports</li>
+        <li>Perfect for formal sharing</li>
+      </ul>
+      <a href="https://premium-eid-mubarak-cards-by-ansari.vercel.app/" class="cta-button" target="_blank" rel="noopener">
+        Open Collection →
+      </a>
+    </article>
+
+  </section>
+
+  <!-- Sunnah Note -->
+  <section class="sunnah-section">
+    <h3>The Sunnah of Eid Greetings</h3>
+    <p class="hadith">
+      "The Companions of the Prophet ﷺ, when they met on the day of Eid, would say to one another: 
+      'Taqabbal Allāhu minnā wa minkum' — May Allāh accept from us and from you."
+    </p>
+    <p class="hadith-source">— Reported by Ibn Hajar in Fath al-Bari</p>
+  </section>
+
+  <p class="star-decoration" style="text-align: center;">✦ ✦ ✦</p>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p class="branding">Professor Zaid Ansari</p>
+    <p class="academy-name">The Balanced Middle Path Academy, LLC</p>
+    <div class="footer-links">
+      <a href="https://thebalancedmiddlepathacademy.com" target="_blank" rel="noopener">Academy</a>
+      <a href="https://thebalancedmiddlepath.com" target="_blank" rel="noopener">Consulting</a>
+    </div>
+    <p class="copyright">© 2026 All Rights Reserved</p>
+  </footer>
+
+</div>
+
+</body>
+</html>
